@@ -22,7 +22,7 @@ O projeto consiste em um serviço Spring Boot com um endpoint REST que, ao ser c
 ## 🚀 Tecnologias Utilizadas
 
 * **Java 17**
-* **Spring Boot 3.4.2**
+* **Spring Boot 4.0.11**
 * **Spring Boot Actuator** (Exposição de métricas)
 * **Micrometer Tracing + Bridge OTel** (Instrumentação de Traces)
 * **AssertJ** (Asserções fluentes de teste)
